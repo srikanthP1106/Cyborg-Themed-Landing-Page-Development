@@ -1,0 +1,74 @@
+/* =========================================
+   CSS RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #050816;
+    color: #ffffff;
+    font-family: "Rajdhani", sans-serif;
+}
+/* =========================================
+   NAVIGATION
+========================================= */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+}
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+
+}
+.logo {
+    font-family: "Orbitron", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #00f5ff;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+.nav-links a:hover {
+    color: #00f5ff;
+}
+.btn-primary {
+    text-decoration: none;
+    background-color: #00f5ff;
+    color: #050816;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-primary:hover {
+    background-color: #00d9e6;
+    transform: translateY(-2px);
+}
