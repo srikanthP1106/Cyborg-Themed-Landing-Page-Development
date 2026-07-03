@@ -1,0 +1,41 @@
+/* =========================================
+   TECHNOLOGY SECTION
+========================================= */
+
+.technology{
+    padding:100px 80px;
+}
+
+.technology-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+    margin-top:60px;
+}
+
+.technology-card{
+    background:#0b1024;
+    border:2px solid rgba(0,245,255,.15);
+    border-radius:20px;
+    padding:35px;
+    transition:all .4s ease;
+}
+
+.technology-card h3{
+    font-family:"Orbitron",sans-serif;
+    color:#00f5ff;
+    margin-bottom:18px;
+}
+
+.technology-card p{
+    color:#b8c1d9;
+    line-height:1.7;
+}
+
+.technology-card:hover{
+    transform:translateY(-12px) scale(1.03);
+    border-color:#00f5ff;
+    box-shadow:
+        0 0 20px rgba(0,245,255,.35),
+        0 0 40px rgba(0,245,255,.15);
+}
