@@ -93,3 +93,19 @@ nav {
 .btn-primary:hover::before {
     left: 130%;
 }
+
+/* =========================================
+   ACTIVE NAVIGATION
+========================================= */
+
+.nav-links a.active{
+
+    color:#00f5ff;
+
+    font-weight:700;
+
+    border-bottom:2px solid #00f5ff;
+
+    padding-bottom:6px;
+
+}

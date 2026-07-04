@@ -117,3 +117,51 @@ nav{
 }
 
 }
+/* =========================================
+   SCROLL REVEAL
+========================================= */
+
+.hidden{
+    opacity:0;
+    transform:translateY(200px);
+    transition:all 2s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* =========================================
+   PREMIUM HOVER EFFECTS
+========================================= */
+
+.about-card,
+.technology-card,
+.project-card,
+.contact-info,
+.contact-form{
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+
+}
+
+.about-card:hover,
+.technology-card:hover,
+.project-card:hover,
+.contact-info:hover,
+.contact-form:hover{
+
+    transform:translateY(-12px);
+
+    border-color:#00ffff;
+
+    box-shadow:
+        0 0 15px rgba(0,255,255,.3),
+        0 0 35px rgba(0,255,255,.2),
+        0 0 60px rgba(0,255,255,.1);
+
+}

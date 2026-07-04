@@ -78,3 +78,29 @@
     background:#00f5ff;
     color:#050816;
 }
+/* =========================================
+   PROJECT TECHNOLOGY TAGS
+========================================= */
+
+.project-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:18px 0;
+}
+
+.project-tags span{
+    padding:6px 14px;
+    border:1px solid #00f5ff;
+    border-radius:20px;
+    color:#00f5ff;
+    font-size:.8rem;
+    font-weight:600;
+    background:rgba(0,245,255,.08);
+    transition:.3s;
+}
+
+.project-tags span:hover{
+    background:#00f5ff;
+    color:#050816;
+}
